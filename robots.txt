@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gdeoko.github.io/oko-nedvizhimost-tolyatti-lidy/sitemap.xml
